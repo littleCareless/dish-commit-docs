@@ -9,7 +9,7 @@ hero:
     alt: Dish AI Commit Gen
   actions:
     - theme: brand
-      text: 快速开始
+      text: 快速开始111
       link: /guide/getting-started
     - theme: alt
       text: 在 GitHub 上查看
